@@ -1,0 +1,9 @@
+{
+  "type": "ore_compass:tune_compass",
+  "compass": {
+    "tag": "forge:tools/ore_compass"
+  },
+  "ore": {"item": "minecraft:raw_copper"},
+  "ore_type": "copper",
+  "ore_count": 4
+}

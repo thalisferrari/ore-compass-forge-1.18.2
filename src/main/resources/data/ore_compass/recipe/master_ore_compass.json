@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NSN",
+    "ABA",
+    "NLN"
+  ],
+  "key": {
+    "N": {"item": "minecraft:netherite_scrap"},
+    "S": {"item": "minecraft:nether_star"},
+    "A": {"item": "minecraft:ancient_debris"},
+    "B": {"item": "ore_compass:advanced_ore_compass"},
+    "L": {"item": "minecraft:lodestone"}
+  },
+  "result": {
+    "item": "ore_compass:master_ore_compass",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ore_compass:item/basic_ore_compass_body",
+    "layer1": "ore_compass:item/default_needle_07"
+  }
+}

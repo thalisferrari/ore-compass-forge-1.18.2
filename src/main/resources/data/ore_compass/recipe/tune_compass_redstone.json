@@ -1,0 +1,9 @@
+{
+  "type": "ore_compass:tune_compass",
+  "compass": {
+    "tag": "forge:tools/ore_compass"
+  },
+  "ore": {"item": "minecraft:redstone"},
+  "ore_type": "redstone",
+  "ore_count": 4
+}
